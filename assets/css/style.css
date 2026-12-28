@@ -1,7 +1,7 @@
-@font-face{font-family:Pretendard;font-weight:400;src:url(../fonts/Pretendard-Regular.otf)}
-@font-face{font-family:Pretendard;font-weight:500;src:url(../fonts/Pretendard-Medium.otf)}
-@font-face{font-family:Pretendard;font-weight:600;src:url(../fonts/Pretendard-SemiBold.otf)}
-@font-face{font-family:Pretendard;font-weight:700;src:url(../fonts/Pretendard-Bold.otf)}
+@font-face{font-family:Pretendard;font-weight:400;src:url(../fonts/Pretendard-Regular.woff2) format('woff2')}
+@font-face{font-family:Pretendard;font-weight:500;src:url(../fonts/Pretendard-Medium.woff2) format('woff2')}
+@font-face{font-family:Pretendard;font-weight:600;src:url(../fonts/Pretendard-SemiBold.woff2) format('woff2')}
+@font-face{font-family:Pretendard;font-weight:700;src:url(../fonts/Pretendard-Bold.woff2) format('woff2')}
 
 :root{
   --bg:#0b0b0c; --bg2:#121214; --line:#232327; --text:#f2f0ea; --mute:#8d8b86;

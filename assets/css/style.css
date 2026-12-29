@@ -264,3 +264,20 @@ html.static .hero{min-height:980px}
 .stage .shot{box-shadow:0 2px 6px rgba(10,0,40,.18),0 24px 48px -12px rgba(10,0,60,.45),0 60px 120px -30px rgba(10,0,60,.55)}
 .stage--hele .shot{box-shadow:0 2px 6px rgba(0,0,0,.25),0 30px 60px -15px rgba(0,0,0,.6)}
 .hs{box-shadow:0 2px 8px rgba(0,0,0,.3),0 40px 90px -25px rgba(0,0,0,.85)}
+
+/* career bullets + highlighter */
+.tl__list{list-style:none;margin-top:12px;max-width:680px}
+.tl__list li{position:relative;padding-left:18px;color:#a9a7a1;font-size:15.5px;line-height:1.6;margin-top:6px}
+.tl__list li::before{content:"";position:absolute;left:0;top:.8em;width:8px;height:1px;background:var(--accent)}
+.tl__list em{font-style:normal;color:#6f6d68;font-size:.92em}
+.tl__list mark{color:var(--text);font-weight:600;background:linear-gradient(transparent 58%,rgba(214,255,74,.38) 58%) no-repeat 0 0/100% 100%;padding:0 2px}
+html.hl-anim .tl__list mark{background-size:0% 100%;transition:background-size .9s cubic-bezier(.2,.7,.2,1) .35s}
+html.hl-anim .tl.on .tl__list mark{background-size:100% 100%}
+@media (max-width:900px){
+  .project__body,.project--alt .project__body,.project--hele .project__body{grid-template-columns:1fr;gap:40px}
+  .mini-stats{flex-wrap:wrap;row-gap:12px}
+  .mini-stats span{white-space:nowrap}
+  .project__meta{flex-wrap:wrap;row-gap:10px}
+  .project__meta .tag,.project__meta .period{white-space:nowrap;flex-shrink:0}
+  .project__meta .kind{flex-basis:100%;margin-left:0;padding-left:0;border-left:0}
+}

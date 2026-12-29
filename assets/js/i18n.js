@@ -29,11 +29,11 @@ window.I18N = {
     "hele.f1": "Privacy by design — the app never knows or stores your home location", "hele.f2": "Nearby sharing only as ~200 m cells, deleted the moment a walk ends",
     "hele.f3": "A custom map style that draws each walk as a ribbon and paw prints", "hele.f4": "No rankings — levels grow with time spent walking together",
     "career.title": "Career",
-    "c0.t": "Independent", "c0.d": "Running Instok, app development",
-    "c1.t": "Daou Tech · Mail backend & security", "c1.d": "Multi-tenant cloud mail-security service; lossless mail platform migration 3.0 → 4.0 (Airflow, Kubernetes)",
-    "c2.t": "AhnLab · EDR team", "c2.d": "Linux EDR agent, automated policy migration, automated integration test environment",
-    "c3.t": "SECUI · Development team 1", "c3.d": "Log search, real-time monitoring and dashboards for next-gen firewall and IPS (ClickHouse)",
-    "c4.t": "Hanyang University", "c4.d": "B.S. Computer Science (double major in Chinese–Korean interpretation) · M.S. Computer & Software",
+    "c0.t": "Independent", "c0.d": "<li><mark>Planning, building and running</mark> Instok (inventory &amp; order SaaS)</li><li>Building Hele (dog-walking app)</li>",
+    "c1.t": "Daou Tech · Mail backend & security", "c1.d": "<li>Designed a multi-tenant cloud mail-security daemon <em>(Redis policy cache, real-time policy enforcement)</em></li><li>Mail Engine 4.0 SMTP/IMAP daemon module for storage-server integration <em>(C/C++, Kubernetes)</em></li><li><mark>Lossless migration</mark> of mail data 3.0 → 4.0 <em>(Airflow pipeline, automated integrity checks)</em></li>",
+    "c2.t": "AhnLab · EDR team", "c2.d": "<li>IPC module for the Linux EDR agent <em>(C++, Boost ASIO)</em></li><li>Automated EDR policy migration <em>(Python)</em></li><li>Built an <mark>automated integration test environment</mark> with GoCD and Gauge</li>",
+    "c3.t": "SECUI · Development team 1", "c3.d": "<li>Status query and SNMP MIB for next-gen firewall <em>(C)</em></li><li>IPS log search and <mark>real-time threat &amp; traffic monitoring</mark> <em>(Python, ClickHouse)</em></li><li>Patched a net-snmp memory leak</li>",
+    "c4.t": "Hanyang University", "c4.d": "<li><mark>M.S.</mark> Computer &amp; Software</li><li>B.S. Computer Science</li><li>Double major in Chinese–Korean interpretation</li>",
     "contact.eyebrow": "CONTACT", "contact.t": "Looking for the next thing to build together.", "contact.mail": "Send an email"
   }
 };

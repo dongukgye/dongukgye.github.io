@@ -119,8 +119,9 @@
   // timeline line draw + items
   gsap.fromTo('.timeline__line span', { scaleY: 0 }, { scaleY: 1, ease: 'none',
     scrollTrigger: { trigger: '.timeline', start: 'top 70%', end: 'bottom 70%', scrub: true } });
+  root.classList.add('hl-anim');
   gsap.utils.toArray('.tl').forEach(t => {
-    gsap.from(t, { x: 40, opacity: 0, duration: 1, ease, scrollTrigger: { trigger: t, start: 'top 85%' } });
+    gsap.from(t, { x: 40, opacity: 0, duration: 1, ease, scrollTrigger: { trigger: t, start: 'top 85%', onEnter: () => t.classList.add('on') } });
   });
 
   // contact

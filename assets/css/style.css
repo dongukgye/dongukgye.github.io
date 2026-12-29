@@ -271,7 +271,7 @@ html.static .hero{min-height:980px}
 .tl__list li::before{content:"";position:absolute;left:0;top:.8em;width:8px;height:1px;background:var(--accent)}
 .tl__list em{font-style:normal;color:#6f6d68;font-size:.92em}
 .tl__list mark{color:var(--text);font-weight:600;background:linear-gradient(transparent 58%,rgba(214,255,74,.38) 58%) no-repeat 0 0/100% 100%;padding:0 2px}
-html.hl-anim .tl__list mark{background-size:0% 100%;transition:background-size .9s cubic-bezier(.2,.7,.2,1) .35s}
+html.hl-anim .tl__list mark{background-size:0% 100%;transition:background-size .7s cubic-bezier(.2,.7,.2,1) .15s}
 html.hl-anim .tl.on .tl__list mark{background-size:100% 100%}
 @media (max-width:900px){
   .project__body,.project--alt .project__body,.project--hele .project__body{grid-template-columns:1fr;gap:40px}
@@ -280,4 +280,16 @@ html.hl-anim .tl.on .tl__list mark{background-size:100% 100%}
   .project__meta{flex-wrap:wrap;row-gap:10px}
   .project__meta .tag,.project__meta .period{white-space:nowrap;flex-shrink:0}
   .project__meta .kind{flex-basis:100%;margin-left:0;padding-left:0;border-left:0}
+}
+
+/* hero: opaque frames, kept clear of the headline */
+.hs img,.hs--2 img,.hs--3 img,.hs--4 img{opacity:1}
+@media (min-width:901px){
+  .hero__stack{right:-10vw;width:min(54vw,820px)}
+  .hs--1{width:54%;right:13%}
+}
+@media (max-width:900px){
+  .hero{justify-content:flex-start;padding-top:120px;padding-bottom:110px}
+  .hero::before{display:none}
+  .hero__stack{position:relative;right:auto;top:auto;transform:none;width:calc(100% + 2 * var(--pad));margin:48px calc(-1 * var(--pad)) 0;height:auto;aspect-ratio:1/0.9;opacity:1}
 }

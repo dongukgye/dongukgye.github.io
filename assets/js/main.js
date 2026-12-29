@@ -70,46 +70,46 @@
       scrollTrigger: { trigger: st, start: 'top bottom', end: 'bottom top', scrub: true } });
     const back = st.querySelector('.st-back, .hp-1');
     if (back) gsap.to(back, { y: 60, ease: 'none', scrollTrigger: { trigger: st, start: 'top bottom', end: 'bottom top', scrub: true } });
-    gsap.from(st.querySelectorAll('.stage__badge, .stage__note'), { y: 60, opacity: 0, duration: 1.2, ease,
-      scrollTrigger: { trigger: st, start: 'top 60%' } });
-    gsap.from(st, { scale: 0.94, duration: 1.6, ease: 'expo.out', scrollTrigger: { trigger: st, start: 'top 90%' } });
+    gsap.from(st.querySelectorAll('.stage__badge, .stage__note'), { y: 60, opacity: 0, duration: 0.75, ease,
+      scrollTrigger: { trigger: st, start: 'top 95%' } });
+    gsap.from(st, { scale: 0.94, duration: 0.9, ease: 'expo.out', scrollTrigger: { trigger: st, start: 'top 95%' } });
   });
 
   // intro
-  gsap.from('.intro__photo', { y: 80, rotate: -4, opacity: 0, duration: 1.4, ease, scrollTrigger: { trigger: '.intro', start: 'top 85%' } });
-  gsap.from('.intro__text > *', { y: 40, opacity: 0, duration: 1.1, stagger: 0.08, ease, scrollTrigger: { trigger: '.intro', start: 'top 80%' } });
+  gsap.from('.intro__photo', { y: 80, rotate: -4, opacity: 0, duration: 0.8, ease, scrollTrigger: { trigger: '.intro', start: 'top 95%' } });
+  gsap.from('.intro__text > *', { y: 40, opacity: 0, duration: 0.7, stagger: 0.08, ease, scrollTrigger: { trigger: '.intro', start: 'top 95%' } });
   gsap.fromTo('.intro__photo img', { yPercent: -2, scale: 1.05 }, { yPercent: 2, scale: 1.05, ease: 'none', scrollTrigger: { trigger: '.intro', start: 'top bottom', end: 'bottom top', scrub: true } });
 
   // counters
   counters.forEach(c => {
     const o = { v: 0 };
-    gsap.to(o, { v: +c.dataset.to, duration: 1.8, ease: 'power2.out', onUpdate: () => { c.textContent = fmt(o.v); },
-      scrollTrigger: { trigger: c, start: 'top 85%', once: true } });
+    gsap.to(o, { v: +c.dataset.to, duration: 1.1, ease: 'power2.out', onUpdate: () => { c.textContent = fmt(o.v); },
+      scrollTrigger: { trigger: c, start: 'top 95%', once: true } });
   });
-  gsap.from('.stat', { y: 40, opacity: 0, duration: 1, stagger: 0.1, ease,
-    scrollTrigger: { trigger: '.stats', start: 'top 85%' } });
+  gsap.from('.stat', { y: 40, opacity: 0, duration: 0.7, stagger: 0.1, ease,
+    scrollTrigger: { trigger: '.stats', start: 'top 95%' } });
 
   // generic reveals (outside hero)
   gsap.utils.toArray('section:not(.hero) .reveal-up').forEach(el => {
-    gsap.from(el, { y: 50, opacity: 0, duration: 1.1, ease, scrollTrigger: { trigger: el, start: 'top 88%' } });
+    gsap.from(el, { y: 50, opacity: 0, duration: 0.7, ease, scrollTrigger: { trigger: el, start: 'top 95%' } });
   });
   gsap.utils.toArray('.about__grid, .others__row').forEach(g => {
-    gsap.from(g.querySelectorAll('.reveal-card'), { y: 70, opacity: 0, duration: 1.1, stagger: 0.12, ease,
-      scrollTrigger: { trigger: g, start: 'top 82%' } });
+    gsap.from(g.querySelectorAll('.reveal-card'), { y: 70, opacity: 0, duration: 0.7, stagger: 0.08, ease,
+      scrollTrigger: { trigger: g, start: 'top 95%' } });
   });
 
   // projects
   gsap.utils.toArray('.project').forEach(p => {
-    gsap.from(p.querySelector('.project__name .split'), { yPercent: 105, duration: 1.2, ease,
-      scrollTrigger: { trigger: p, start: 'top 80%' } });
+    gsap.from(p.querySelector('.project__name .split'), { yPercent: 105, duration: 0.75, ease,
+      scrollTrigger: { trigger: p, start: 'top 95%' } });
     gsap.from(p.querySelectorAll('.project__meta, .project__name small, .lead, .feat li, .stack, .mini-stats, .links'),
-      { y: 30, opacity: 0, duration: 0.9, stagger: 0.05, ease, scrollTrigger: { trigger: p.querySelector('.project__body'), start: 'top 80%' } });
+      { y: 30, opacity: 0, duration: 0.6, stagger: 0.05, ease, scrollTrigger: { trigger: p.querySelector('.project__body'), start: 'top 95%' } });
     p.querySelectorAll('.clip').forEach((f, i) => {
       gsap.fromTo(f, { clipPath: 'inset(100% 0% 0% 0% round 16px)' },
-        { clipPath: 'inset(0% 0% 0% 0% round 16px)', duration: 1.4, delay: i * 0.15, ease: 'expo.out',
-          scrollTrigger: { trigger: f, start: 'top 85%' } });
-      gsap.fromTo(f.querySelector('img'), { scale: 1.25 }, { scale: 1, duration: 1.8, delay: i * 0.15, ease: 'expo.out',
-        scrollTrigger: { trigger: f, start: 'top 85%' } });
+        { clipPath: 'inset(0% 0% 0% 0% round 16px)', duration: 0.8, delay: i * 0.08, ease: 'expo.out',
+          scrollTrigger: { trigger: f, start: 'top 95%' } });
+      gsap.fromTo(f.querySelector('img'), { scale: 1.25 }, { scale: 1, duration: 1.1, delay: i * 0.08, ease: 'expo.out',
+        scrollTrigger: { trigger: f, start: 'top 95%' } });
     });
     p.querySelectorAll('.parallax').forEach(f => {
       gsap.to(f, { yPercent: -18, ease: 'none', scrollTrigger: { trigger: p, start: 'top bottom', end: 'bottom top', scrub: true } });
@@ -118,15 +118,15 @@
 
   // timeline line draw + items
   gsap.fromTo('.timeline__line span', { scaleY: 0 }, { scaleY: 1, ease: 'none',
-    scrollTrigger: { trigger: '.timeline', start: 'top 70%', end: 'bottom 70%', scrub: true } });
+    scrollTrigger: { trigger: '.timeline', start: 'top 85%', end: 'bottom 85%', scrub: true } });
   root.classList.add('hl-anim');
   gsap.utils.toArray('.tl').forEach(t => {
-    gsap.from(t, { x: 40, opacity: 0, duration: 1, ease, scrollTrigger: { trigger: t, start: 'top 85%', onEnter: () => t.classList.add('on') } });
+    gsap.from(t, { x: 40, opacity: 0, duration: 0.7, ease, scrollTrigger: { trigger: t, start: 'top 95%', onEnter: () => t.classList.add('on') } });
   });
 
   // contact
-  gsap.from('.contact__title .split', { yPercent: 105, duration: 1.3, ease, scrollTrigger: { trigger: '.contact', start: 'top 75%' } });
-  gsap.from('.contact__links', { y: 30, opacity: 0, duration: 1, ease, delay: 0.2, scrollTrigger: { trigger: '.contact', start: 'top 75%' } });
+  gsap.from('.contact__title .split', { yPercent: 105, duration: 0.8, ease, scrollTrigger: { trigger: '.contact', start: 'top 85%' } });
+  gsap.from('.contact__links', { y: 30, opacity: 0, duration: 0.7, ease, delay: 0.1, scrollTrigger: { trigger: '.contact', start: 'top 85%' } });
 
   // recompute trigger positions once images and fonts have loaded
   addEventListener('load', () => ScrollTrigger.refresh());

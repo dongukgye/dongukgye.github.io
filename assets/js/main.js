@@ -126,6 +126,8 @@
 
   // contact
   gsap.from('.contact__title .split', { yPercent: 105, duration: 1.3, ease, scrollTrigger: { trigger: '.contact', start: 'top 75%' } });
-  gsap.from('.contact__links .btn', { y: 30, opacity: 0, duration: 1, stagger: 0.1, ease, scrollTrigger: { trigger: '.contact__links', start: 'top 90%' } });
+  gsap.from('.contact__links .btn', { y: 30, opacity: 0, duration: 1, stagger: 0.1, ease, clearProps: 'transform', scrollTrigger: { trigger: '.contact', start: 'top 75%' } });
 
+  // recompute trigger positions once images and fonts have loaded
+  addEventListener('load', () => ScrollTrigger.refresh());
 })();
